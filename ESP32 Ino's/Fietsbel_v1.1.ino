@@ -50,13 +50,13 @@ const char* thuisSSID     = "JOUW_THUIS_WIFI";
 const char* thuisPassword = "JOUW_WIFI_WACHTWOORD";
 
 // Hotspot-Wifi 
-const char* ssid = "Medapak Fietsbel Instellingen";
-const char* password = "medapak1234";
+const char* ssid = "Digitale fietsbel Instellingen";
+const char* password = "12345678";
 
 // URL's op jouw server (bijv. GitHub Raw links)
-const String HUIDIGE_VERSIE   = "1.0";
-const char* UPDATES_LIJST_URL = "https://raw.githubusercontent.com/frankstolp80/medapak-fietsbel/refs/heads/main/updates.txt";
-const String GITHUB_BASE_URL  = "https://raw.githubusercontent.com/frankstolp80/medapak-fietsbel/refs/heads/main/";
+const String HUIDIGE_VERSIE   = "1.1";
+const char* UPDATES_LIJST_URL = "https://raw.githubusercontent.com/frankstolp80/Digitale-fietsbel/refs/heads/main/updates.txt";
+const String GITHUB_BASE_URL  = "https://raw.githubusercontent.com/frankstolp80/Digitale-fietsbel/refs/heads/main/";
 String beschikbareUpdatesHTML = "";
 bool updateCheckGedaan = false; // <-- NIEUW: Voorkomt vertraging bij elke klik
 
